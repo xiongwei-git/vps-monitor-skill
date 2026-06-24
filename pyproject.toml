@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hermes-monitor"
+version = "0.1.0"
+description = "Minimal Hermes monitoring checks for TCP, HTTP, and SSL expiration."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+hermes-monitor = "hermes_monitor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
