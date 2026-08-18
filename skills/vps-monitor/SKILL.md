@@ -1,11 +1,15 @@
 ---
 name: vps-monitor
-description: Use when configuring, running, testing, sharing, or extending a VPS monitoring skill for TCP/HTTP/SSL checks, YAML target configuration, unified alert events, RuleEngine decisions, in-memory deduplication, recovery notifications, scheduled execution, and Hermes message-channel delivery.
+description: Use when a Hermes user asks to check or monitor VPS/server status, endpoint availability, SSH-port reachability, HTTP health, SSL expiry, alerts, recovery, or scheduled VPS reports. Also covers configuring, running, testing, sharing, or extending the VPS Monitor project. VPS administration and SSH changes are outside this skill.
 ---
 
 # VPS Monitor
 
 Use this skill to monitor VPS and service health from a Hermes-accessible Python repo.
+
+## Capability Boundary
+
+This skill performs configured TCP, HTTP, and SSL endpoint checks and reports monitoring results. It does not perform SSH administration, service restarts, upgrades, firewall changes, repository edits, or server reboots. Route those operations to a separate reviewed operations capability.
 
 The skill contains:
 
